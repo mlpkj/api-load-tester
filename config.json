@@ -1,0 +1,14 @@
+{
+    "target_url": "http://localhost:8080/api/register",
+    "concurrent_users": 100,
+    "total_requests": 1000,
+    "ramp_up_seconds": 10,
+    "request_timeout": 30,
+    "random_delay_min_ms": 50,
+    "random_delay_max_ms": 500,
+    "fields": {
+        "username": "auto",
+        "password": "auto",
+        "email": "auto"
+    }
+}
